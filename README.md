@@ -79,6 +79,10 @@ docker build --build-arg VERSION="$(uvx --from setuptools-scm python -m setuptoo
 Arno Bakker (SURF)  
 Hans Trompert (SURF)
 
+## Contributing
+See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions made with AI tools are welcome, but a human
+must review, test and stand behind them.
+
 ## License
 Apache-2.0
 
