@@ -9,7 +9,7 @@ name = "nsi-aura"
 dynamic = ["version"]
 dependencies = [
     "apscheduler==3.11.3",
-    "fastapi[standard]==0.167.0",
+    "fastapi[standard]==0.168.0",
     "fastui==0.9.0",
     "lxml==6.2.1",
     "psycopg2-binary==2.9.13",
