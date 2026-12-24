@@ -18,7 +18,7 @@ dependencies = [
     "python-statemachine==3.2.2",
     "pytz==2026.6",
     "requests==2.34.2",
-    "sqlmodel==0.0.50",
+    "sqlmodel==0.0.51",
     "structlog==26.1.0",
 ]
 requires-python = ">=3.12"
@@ -52,10 +52,10 @@ packages = ["aura", "aura.frontend"]
 [dependency-groups]
 dev = [
     "lxml-stubs==0.5.1",
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "python-statemachine[diagrams]==3.2.2",
     "ruff==0.17.7",
-    "types-pytz==2026.6.0.20261206",
+    "types-pytz==2026.6.0.20261216",
     "types-requests==2.33.0.20261030",
     "pytest==9.2.0",
     "pytest-asyncio==1.5.0",
