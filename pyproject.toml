@@ -55,7 +55,7 @@ dev = [
     "mypy==2.5.0",
     "python-statemachine[diagrams]==3.2.2",
     "ruff==0.17.7",
-    "types-pytz==2026.6.0.20261216",
+    "types-pytz==2026.6.0.20261217",
     "types-requests==2.33.0.20261030",
     "pytest==9.2.0",
     "pytest-asyncio==1.5.0",
